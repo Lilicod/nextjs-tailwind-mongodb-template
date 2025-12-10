@@ -1,16 +1,263 @@
-# Dependencies
-/node_modules
+# ============================================
+# NEXT.JS + TAILWIND + MONGODB TEMPLATE
+# .gitignore
+# ============================================
 
-# Next.js
-/.next
-/out
+# DEPENDENCIES
+node_modules/
+.pnp
+.pnp.js
+.yarn/install-state.gz
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+bun.lockb
 
-# Environment
-.env*.local
+# NEXT.JS
+.next/
+out/
+.next/cache/
+
+# BUILD OUTPUTS
+build/
+dist/
+*.tsbuildinfo
+next-env.d.ts
+
+# ENVIRONMENT VARIABLES
 .env
+.env.local
+.env*.local
+!.env.example
 
-# Logs
+# LOGS
 *.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs/
 
-# OS
+# COVERAGE
+coverage/
+.nyc_output/
+*.lcov
+
+# DOCKER
+docker-compose.override.yml
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OPERATING SYSTEM
 .DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# TEMPORARY FILES
+.cache/
+tmp/
+temp/
+*.tmp
+*.temp
+
+# VERCIEL DEPLOYMENTS
+.vercel/
+
+# TESTING
+jest-cache/
+test-results/
+
+# MONGODB DATA (if running locally)
+data/
+mongo-data/
+mongodb-data/
+
+# OPTIONAL: LINTER CACHES
+.eslintcache
+.stylelintcache
+.prettiercache
+EOFcat > .gitignore << 'EOF'
+# ============================================
+# NEXT.JS + TAILWIND + MONGODB TEMPLATE
+# .gitignore
+# ============================================
+
+# DEPENDENCIES
+node_modules/
+.pnp
+.pnp.js
+.yarn/install-state.gz
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+bun.lockb
+
+# NEXT.JS
+.next/
+out/
+.next/cache/
+
+# BUILD OUTPUTS
+build/
+dist/
+*.tsbuildinfo
+next-env.d.ts
+
+# ENVIRONMENT VARIABLES
+.env
+.env.local
+.env*.local
+!.env.example
+
+# LOGS
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs/
+
+# COVERAGE
+coverage/
+.nyc_output/
+*.lcov
+
+# DOCKER
+docker-compose.override.yml
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OPERATING SYSTEM
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# TEMPORARY FILES
+.cache/
+tmp/
+temp/
+*.tmp
+*.temp
+
+# VERCIEL DEPLOYMENTS
+.vercel/
+
+# TESTING
+jest-cache/
+test-results/
+
+# MONGODB DATA (if running locally)
+data/
+mongo-data/
+mongodb-data/
+
+# OPTIONAL: LINTER CACHES
+.eslintcache
+.stylelintcache
+.prettiercache
+EOFcat > .gitignore << 'EOF'
+# ============================================
+# NEXT.JS + TAILWIND + MONGODB TEMPLATE
+# .gitignore
+# ============================================
+
+# DEPENDENCIES
+node_modules/
+.pnp
+.pnp.js
+.yarn/install-state.gz
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+bun.lockb
+
+# NEXT.JS
+.next/
+out/
+.next/cache/
+
+# BUILD OUTPUTS
+build/
+dist/
+*.tsbuildinfo
+next-env.d.ts
+
+# ENVIRONMENT VARIABLES
+.env
+.env.local
+.env*.local
+!.env.example
+
+# LOGS
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs/
+
+# COVERAGE
+coverage/
+.nyc_output/
+*.lcov
+
+# DOCKER
+docker-compose.override.yml
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OPERATING SYSTEM
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# TEMPORARY FILES
+.cache/
+tmp/
+temp/
+*.tmp
+*.temp
+
+# VERCIEL DEPLOYMENTS
+.vercel/
+
+# TESTING
+jest-cache/
+test-results/
+
+# MONGODB DATA (if running locally)
+data/
+mongo-data/
+mongodb-data/
+
+# OPTIONAL: LINTER CACHES
+.eslintcache
+.stylelintcache
+.prettiercache

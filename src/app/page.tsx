@@ -47,13 +47,6 @@ export default async function Home() {
                 >
                   Test Health Endpoint
                 </a>
-                <a 
-                  href="/api/health/db" 
-                  className="inline-block ml-3 bg-gray-600 text-white px-4 py-2 rounded hover:bg-gray-700 transition"
-                  target="_blank"
-                >
-                  Test DB Endpoint
-                </a>
               </div>
             </div>
           </div>
@@ -124,3 +117,51 @@ export default async function Home() {
     </div>
   )
 }
+
+// export default function Home() {
+//   return (
+//     <div className="container mx-auto px-4 py-16 text-center">
+//       <h1 className="text-4xl font-bold mb-6">
+//         Next.js + Tailwind + MongoDB Template
+//       </h1>
+//       <p className="text-xl text-gray-600 mb-8">
+//         A production-ready template for your next project
+//       </p>
+      
+//       <div className="max-w-2xl mx-auto bg-white rounded-lg shadow-lg p-8">
+//         <h2 className="text-2xl font-semibold mb-4">✨ Features</h2>
+//         <ul className="space-y-3 text-left">
+//           <li className="flex items-center">
+//             <span className="text-green-500 mr-2">✓</span>
+//             Next.js 14 with App Router
+//           </li>
+//           <li className="flex items-center">
+//             <span className="text-green-500 mr-2">✓</span>
+//             TypeScript & Tailwind CSS
+//           </li>
+//           <li className="flex items-center">
+//             <span className="text-green-500 mr-2">✓</span>
+//             MongoDB Integration
+//           </li>
+//           <li className="flex items-center">
+//             <span className="text-green-500 mr-2">✓</span>
+//             GitHub Actions CI/CD
+//           </li>
+//           <li className="flex items-center">
+//             <span className="text-green-500 mr-2">✓</span>
+//             Docker Support
+//           </li>
+//         </ul>
+        
+//         <div className="mt-8">
+//           <a 
+//             href="/api/health" 
+//             className="inline-block bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition"
+//           >
+//             Test API Health
+//           </a>
+//         </div>
+//       </div>
+//     </div>
+//   )
+// }
